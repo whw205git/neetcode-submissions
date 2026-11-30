@@ -8,7 +8,7 @@ class Solution:
             prev2 = prev1
             prev1 = current
 
-        return current
+        return prev1
         
         # if len(nums) == 1:
         #     return nums[0]
